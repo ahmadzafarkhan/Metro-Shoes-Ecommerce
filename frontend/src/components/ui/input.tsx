@@ -1,0 +1,1 @@
+import type { InputHTMLAttributes } from "react"; import { cn } from "../../lib/utils"; export const Input=({className,...p}:InputHTMLAttributes<HTMLInputElement>)=><input className={cn("h-10 w-full rounded-sm border border-[#d9cec1] bg-white px-3 text-sm outline-none focus:border-[#69172d] focus:ring-1 focus:ring-[#69172d]",className)} {...p}/>;

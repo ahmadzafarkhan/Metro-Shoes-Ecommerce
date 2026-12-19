@@ -1,0 +1,1 @@
+import type { ReactNode } from "react"; import { Header } from "./Header"; import { Footer } from "./Footer"; export function AppShell({children}:{children:ReactNode}){return <><Header/><main className="mx-auto min-h-[65vh] max-w-6xl px-6 py-8">{children}</main><Footer/></>}

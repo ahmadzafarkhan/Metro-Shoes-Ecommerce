@@ -1,0 +1,1 @@
+import type { HTMLAttributes } from "react"; import { cn } from "../../lib/utils"; export const Card=({className,...p}:HTMLAttributes<HTMLDivElement>)=><div className={cn("rounded-sm border border-[#e9dfd4] bg-white",className)} {...p}/>;

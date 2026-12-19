@@ -1,0 +1,1 @@
+import { Link } from "react-router-dom"; import { Button } from "../components/ui/button"; export function NotFoundPage(){return <div className="py-24 text-center"><p className="text-sm text-wine">404</p><h1 className="mt-2 text-4xl">This page has stepped out.</h1><Button asChild className="mt-6"><Link to="/">Return home</Link></Button></div>}
